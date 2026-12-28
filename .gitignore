@@ -1,0 +1,11 @@
+# Видео
+*.mp4
+*.mov
+*.webm
+
+# Служебное
+.DS_Store
+.claude/
+.vercel/
+node_modules/
+.env*

@@ -1,0 +1,8 @@
+# Нужны только для локальной разработки
+server.js
+js/dev.js
+README.md
+.claude
+*.mp4
+*.mov
+*.webm
